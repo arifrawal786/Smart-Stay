@@ -1,0 +1,241 @@
+/* ===============================
+   🌆 SMART PG FINDER MAIN STYLES
+   =============================== */
+
+/* Body & Background */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #2a5298, #1e3c72);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Background Animation */
+.bg-animation {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(-45deg, #ff6b6b, #f7d794, #1dd1a1, #5f27cd);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+/* ===============================
+   🌀 LOGO & HEADER
+   =============================== */
+.logo-container {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+    border: 4px solid #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    background: #fff;
+    transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+    transform: scale(1.05);
+}
+
+.logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: rotateLogo 10s linear infinite;
+}
+
+
+
+/* Project Title & Tagline */
+.project-name {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.project-tagline {
+    font-size: 1.2rem;
+    color: #f1f1f1;
+    margin-bottom: 35px;
+}
+
+/* ===============================
+   🔐 LOGIN / REGISTER CARD
+   =============================== */
+.login-card {
+    max-width: 420px;
+    width: 100%;
+    border-radius: 25px;
+    background: #ffffff;
+    color: #333;
+    padding: 35px 30px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+}
+
+/* Card Header */
+.login-card h3 {
+    font-weight: 700;
+    color: #1e3c72;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn-icon {
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 12px 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-icon:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+}
+
+/* Special Button Colors */
+.btn-primary {
+    background: linear-gradient(45deg, #0072ff, #00c6ff);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #43e97b, #38f9d7);
+    border: none;
+}
+
+/* Footer */
+footer, .text-center.mt-5 {
+    font-size: 0.9rem;
+    color: #ddd;
+    margin-top: 60px;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .project-name {
+        font-size: 2rem;
+    }
+    .login-card {
+        width: 90%;
+        padding: 25px 20px;
+    }
+}
+
+
+/* Registration Card */
+.register-card {
+    max-width: 450px;
+    width: 100%;
+    border-radius: 25px;
+    background: #ffffff; /* Solid white card */
+    color: #333;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.register-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+}
+
+/* Form Labels with Icons */
+.register-card .form-label i {
+    margin-right: 8px;
+    color: #1e3c72;
+}
+
+/* Input focus effect */
+.register-card input:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 10px rgba(30,60,114,0.2);
+}
+
+/* Buttons */
+.btn-icon {
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 12px 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-icon:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Card Title */
+.register-card .card-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #1e3c72;
+}
+
+/* Login Card */
+.login-card {
+    max-width: 420px;
+    width: 100%;
+    border-radius: 25px;
+    background: #ffffff;
+    color: #333;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.login-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+}
+
+/* Form Labels with Icons */
+.login-card .form-label i {
+    margin-right: 8px;
+    color: #1e3c72;
+}
+
+/* Input focus effect */
+.login-card input:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 10px rgba(30,60,114,0.2);
+}
+
+/* Buttons */
+.btn-icon {
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 12px 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-icon:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Card Title */
+.login-card .card-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #1e3c72;
+}
